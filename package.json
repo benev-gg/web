@@ -29,8 +29,8 @@
 	},
 	"dependencies": {
 		"@e280/authlocal": "^0.3.15",
-		"@e280/scute": "^0.6.0-5",
-		"@e280/stz": "^0.5.0-4"
+		"@e280/scute": "0.6.0-6",
+		"@e280/stz": "0.5.0-4"
 	},
 	"devDependencies": {
 		"@e280/hottie": "^0.1.9",
