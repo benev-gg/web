@@ -66,6 +66,7 @@ button, [benev-button] {
 [benev-slice] {
 	width: 100%;
 	max-width: var(--benev-site-width);
+	padding-inline: var(--benev-pad);
 	margin-left: auto;
 	margin-right: auto;
 }
@@ -141,7 +142,7 @@ benev-footer {
 	display: flex;
 	gap: var(--benev-space);
 	justify-content: end;
-	padding: var(--benev-space);
+	padding: var(--benev-pad);
 	--benev-link: #fffa;
 }
 
