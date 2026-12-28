@@ -13,11 +13,11 @@ export default template(import.meta.url, async orb => html`
 
 			<title>@benev/web</title>
 			<link rel="icon" href="${dataSvgEmoji("😇")}"/>
-			<script type="module" src="${orb.hashurl("main.bundle.min.js")}"></script>
+			<script type="module" src="${orb.hashUrl("main.bundled.js")}"></script>
 			<style>
 				@layer benev, demo;
 				${html.raw(benevCssText)}
-				${orb.inject("css/demo.css")}
+				${orb.raw("css/demo.css")}
 			</style>
 
 			${socialCard({
